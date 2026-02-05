@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Assignment 1</string>
+    <string name="title">CALCULATOR</string>
+    <string name="default_display">0</string>
+    <string name="advance_mode">ADVANCE MODE</string>
+    <string name="standard_mode">STANDARD MODE</string>
+    <string name ="numpad_0">0</string>
+    <string name ="numpad_1">1</string>
+    <string name ="numpad_2">2</string>
+    <string name ="numpad_3">3</string>
+    <string name ="numpad_4">4</string>
+    <string name ="numpad_5">5</string>
+    <string name ="numpad_6">6</string>
+    <string name ="numpad_7">7</string>
+    <string name ="numpad_8">8</string>
+    <string name ="numpad_9">9</string>
+    <string name ="numpad_add">+</string>
+    <string name="numpad_subtract">-</string>
+    <string name="numpad_multiply">*</string>
+    <string name="numpad_divide">/</string>
+    <string name="numpad_clear">C</string>
+    <string name="numpad_equals">=</string>
+</resources>

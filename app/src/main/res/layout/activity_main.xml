@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingTop="48dp"
+    android:paddingBottom="24dp"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_button"
+        android:textAlignment="center"
+        android:background="@color/background_title"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Display/Result TextView -->
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/default_display"
+        android:textSize="32sp"
+        android:textColor="@color/text_display"
+        android:gravity="center_vertical|end"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+        android:background="@color/background_display"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Button Row 1: 1 2 3 + -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/numpad_1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_1"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_2"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_3"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_add"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_add"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_operators" />
+    </LinearLayout>
+
+    <!-- Button Row 2: 4 5 6 - -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/numpad_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_4"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_5"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_6"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_subtract"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_subtract"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_operators" />
+    </LinearLayout>
+
+    <!-- Button Row 3: 7 8 9 * -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/numpad_7"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_7"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_8"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_8"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_9"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_9"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_multiply"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_multiply"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_operators" />
+    </LinearLayout>
+
+    <!-- Button Row 4: C 0 = / -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/numpad_clear"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_clear"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_equals_clear" />
+
+        <Button
+            android:id="@+id/numpad_0"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_0"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_numbers" />
+
+        <Button
+            android:id="@+id/numpad_equals"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_equals"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_equals_clear" />
+
+        <Button
+            android:id="@+id/numpad_divide"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/numpad_divide"
+            android:textSize="20sp"
+            android:textColor="@color/text_button"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/button_operators" />
+    </LinearLayout>
+
+    <!-- Mode Toggle Button -->
+    <Button
+        android:id="@+id/numpad_mode"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/advance_mode"
+        android:textSize="14sp"
+        android:textColor="@color/text_button"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/button_mode" />
+
+    <!-- History TextView -->
+    <TextView
+        android:id="@+id/history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:textColor="@color/text_display"
+        android:padding="12dp"
+        android:background="@color/background_history"
+        android:scrollbars="vertical"
+        android:visibility="gone" />
+
+</LinearLayout>

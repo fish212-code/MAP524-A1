@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main Colors -->
+    <color name="button_numbers">#656D4A</color>
+    <color name="button_operators">#5E503F</color>
+    <color name="button_equals_clear">#A68A64</color>
+    <color name="button_mode">#7F5539</color>
+    <color name="background_display">#EAE0D5</color>
+    <color name="background_history">#FBF8CC</color>
+    <color name="background_title">#656D4A</color>
+    <color name="text_button">#EAE0D5</color>
+    <color name="text_display">#22333B</color>
+</resources>
